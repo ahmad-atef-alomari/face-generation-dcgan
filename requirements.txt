@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy
+Pillow
+tqdm
+matplotlib
+scipy
+torch-fidelity
+pytorch-fid
+gradio
